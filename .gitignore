@@ -1,0 +1,21 @@
+# Datasets & Checkpoints
+almightyj_dataset/
+datasets/
+data/
+checkpoints/
+outputs/
+outputs_mbart/
+output/
+
+# Python cache & IDE files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.VSCode/
+.gemini/
+*.bak
+
+# Ignore old Question shells
+Question#1/
+Question#2/
+Question#3/
